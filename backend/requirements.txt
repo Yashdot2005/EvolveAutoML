@@ -1,0 +1,30 @@
+
+# EvolveAutoML - Backend Requirements
+
+# Backend Framework
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# Data Processing
+numpy
+pandas
+scipy
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Hyperparameter Optimization
+optuna
+
+# Model Explainability
+shap
+
+# Database and Authentication
+supabase
+psycopg[binary]
+
+# Environment Configuration
+python-dotenv
